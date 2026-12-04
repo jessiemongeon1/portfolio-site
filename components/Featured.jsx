@@ -1,8 +1,9 @@
-function Featured() {
+function Featured({ onOpen }) {
+  const report = JOURNAL_POSTS.find(p => p.id === "p8");
   return (
     <section id="featured" className="featured container">
-      <span className="eyebrow">Featured work · One book, one app</span>
-      <div className="featured-pair">
+      <span className="eyebrow">Featured work · A book, a benchmark, an app</span>
+      <div className="featured-pair featured-trio">
         <article className="featured-card">
           <div className="featured-body">
             <div className="featured-meta">
@@ -17,6 +18,23 @@ function Featured() {
             <div className="featured-actions">
               <a className="btn primary" href="https://www.amazon.com/Ultimate-Web3-Pocket-Guide-Second-ebook/dp/B0GZWHD6DZ" target="_blank" rel="noreferrer">View on Amazon</a>
               <a className="featured-pub" href="https://www.amazon.com/Mastering-Web3-Documentation-Jessie-Mongeon/dp/B0D48FP8T1" target="_blank" rel="noreferrer">Also by Jessie: <em>Mastering Web3 Documentation</em></a>
+            </div>
+          </div>
+        </article>
+        <article className="featured-card featured-ai">
+          <div className="featured-body">
+            <div className="featured-meta">
+              <span>AI evaluation</span><span>·</span><span>Report</span><span>·</span><span>{report.date}</span>
+            </div>
+            <h2 className="featured-title">
+              <em>Agent skills</em>: how to evaluate one
+            </h2>
+            <p className="featured-dek">
+              What the SKILL.md standard says, what three benchmarks found, and a year of my own eval data on whether a skill file actually helps an agent build.
+            </p>
+            <div className="featured-actions">
+              <button type="button" className="btn primary" onClick={() => onOpen(report)}>Read the report</button>
+              <a className="featured-pub" href="https://agentskills.io/" target="_blank" rel="noreferrer">The Agent Skills standard</a>
             </div>
           </div>
         </article>

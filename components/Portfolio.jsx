@@ -137,29 +137,13 @@ const CLIPPINGS = [
       { label: "API reference", href: "https://docs.wal.app/walrus-memory/sdk/api-reference" },
       { label: "Vercel template", href: "https://github.com/jessiemongeon1/walrus-memory-vercel-template" }
     ]
-  },
-  {
-    id: "c10",
-    pub: "OPEN SOURCE",
-    sub: "Docs automation · GitHub",
-    headline: "CI that keeps the Sui docs correct, on style, and readable by agents",
-    excerpt: "Pipelines that watch source repositories for changes that affect the docs and open fixes, audit every page against the style guide, and check each docs site against the Agent-Friendly Documentation spec every day.",
-    kicker: "Tooling · Automation",
-    year: "2025–present",
-    accent: "green",
-    rot: -0.8,
-    size: "sq",
-    links: [
-      { label: "Docs drift alert", href: "https://github.com/jessiemongeon1/sui-docs-drift-alert" },
-      { label: "Style guide checker", href: "https://github.com/jessiemongeon1/style-guide-checker" },
-      { label: "Agent-friendly docs check", href: "https://github.com/jessiemongeon1/af-docs-check" }
-    ]
   }
+
 ];
 
 function Portfolio() {
   const [filter, setFilter] = React.useState("All");
-  const tags = ["All", "Docs", "Tutorial", "Book", "Whitepaper", "Research", "Talk", "Tooling"];
+  const tags = ["All", "Docs", "Tutorial", "Book", "Whitepaper", "Research", "Talk"];
   const filtered = CLIPPINGS.filter(c =>
     filter === "All" || c.kicker.toLowerCase().includes(filter.toLowerCase())
   );
@@ -172,7 +156,7 @@ function Portfolio() {
           <svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M2,14 Q50,2 100,10 T198,8" stroke="currentColor" strokeWidth="3" fill="none" strokeLinecap="round" /></svg>
         </span>.</h2>
         <p className="portfolio-sub">
-          Selected docs, tutorials, books, and developer tooling across the Web3 stack, each with a link to the real thing.
+          Selected docs, tutorials, books, and developer education across the Web3 stack, each with a link to the real thing.
         </p>
         <div className="portfolio-filters">
           {tags.map(t => (

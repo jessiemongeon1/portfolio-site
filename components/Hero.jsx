@@ -1,6 +1,6 @@
 const { useState, useEffect, useRef } = React;
 function Hero() {
-  const sentence = "I write the docs and developer education for protocols building what's next, and I build my own mobile games and apps.";
+  const sentence = "I write the docs for protocols building what's next, test whether AI agents can actually build with them, and make my own iPhone games and apps.";
   const [typed, setTyped] = useState("");
   const [done, setDone] = useState(false);
   useEffect(() => {
@@ -29,6 +29,7 @@ function Hero() {
         </a>
         <ul className="hero-links">
           <li><a href="#portfolio">Writing</a></li>
+          <li><a href="#ai">AI evaluation</a></li>
           <li><a href="#apps">Apps</a></li>
           <li><a href="#journal">Journal</a></li>
           <li><a href="#about">About</a></li>
@@ -37,10 +38,10 @@ function Hero() {
       </nav>
       <div className="container hero-inner">
         <div className="hero-eyebrow">
-          <span className="dot" /> <span className="eyebrow">Technical Writer · App Builder · Web3 &amp; AI ·&nbsp;est.&nbsp;2021</span>
+          <span className="dot" /> <span className="eyebrow">Technical Writer · AI Evaluation · App Builder ·&nbsp;est.&nbsp;2021</span>
         </div>
         <h1 className="hero-headline">
-          I write the docs. I <em>build</em> the apps.
+          I write the docs. I <em>test</em> them on agents. I <em>build</em> the apps.
         </h1>
         <p className="hero-sentence">
           {typed}
@@ -50,7 +51,11 @@ function Hero() {
           <div className="meta-cards">
             <div className="meta-card">
               <span className="eyebrow">Writing</span>
-              <span>Senior Tech Writer &amp; AI Evaluation Engineer @ Mysten Labs.</span>
+              <span>Senior Tech Writer @ Mysten Labs, owning the Sui docs.</span>
+            </div>
+            <div className="meta-card">
+              <span className="eyebrow">AI evaluation</span>
+              <span>Agent benchmarks and AEO/GEO research for agentic readers.</span>
             </div>
             <div className="meta-card">
               <span className="eyebrow">Building</span>
@@ -59,6 +64,7 @@ function Hero() {
           </div>
           <div className="meta-actions">
             <a className="btn primary" href="#portfolio">See the writing</a>
+            <a className="btn primary" href="#ai">See the AI work</a>
             <a className="btn primary" href="#apps">See the apps</a>
           </div>
         </div>
