@@ -80,12 +80,12 @@ function Studio() {
   return (
     <section id="apps" className="studio portfolio container">
       <div className="portfolio-head">
-        <span className="eyebrow">Apps · Scrap Dog Studios</span>
+        <span className="eyebrow">Apps · iPhone &amp; Android</span>
         <h2>Games and apps I <span className="swoosh">build
           <svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M2,14 Q50,2 100,10 T198,8" stroke="currentColor" strokeWidth="3" fill="none" strokeLinecap="round" /></svg>
         </span>.</h2>
         <p className="portfolio-sub">
-          I run Scrap Dog Studios, a small mobile app studio. Every app here is in production for iPhone and Android, and most of them can be tried in a browser today.
+          Cozy games and everyday apps I design and build myself. Every one is in production for iPhone and Android, and most can be tried in a browser today.
         </p>
         <div className="portfolio-filters">
           {tags.map(t => (
@@ -128,9 +128,6 @@ function Studio() {
         ))}
       </div>
 
-      <div className="studio-more">
-        <a className="btn" href={STUDIO_SITE} target="_blank" rel="noreferrer">Visit scrapdogstudios.com</a>
-      </div>
     </section>
   );
 }

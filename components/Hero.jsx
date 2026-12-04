@@ -1,6 +1,6 @@
 const { useState, useEffect, useRef } = React;
 function Hero() {
-  const sentence = "I write the docs and developer education for protocols building what's next, and I build mobile games and apps at my own studio.";
+  const sentence = "I write the docs and developer education for protocols building what's next, and I build my own mobile games and apps.";
   const [typed, setTyped] = useState("");
   const [done, setDone] = useState(false);
   useEffect(() => {
@@ -54,7 +54,7 @@ function Hero() {
             </div>
             <div className="meta-card">
               <span className="eyebrow">Building</span>
-              <span>Six games and apps at Scrap Dog Studios.</span>
+              <span>Six games and apps for iPhone &amp; Android.</span>
             </div>
           </div>
           <div className="meta-actions">

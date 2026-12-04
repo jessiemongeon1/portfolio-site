@@ -33,7 +33,7 @@ function Featured() {
             </p>
             <div className="featured-actions">
               <a className="btn primary" href="https://hookbook.base44.app/" target="_blank" rel="noreferrer">Try Giftstitch</a>
-              <a className="featured-pub" href="https://scrapdogstudios.com/giftstitch/" target="_blank" rel="noreferrer">From <em>Scrap Dog Studios</em></a>
+              <a className="featured-pub" href="https://scrapdogstudios.com/giftstitch/" target="_blank" rel="noreferrer">More about <em>Giftstitch</em></a>
             </div>
           </div>
         </article>
