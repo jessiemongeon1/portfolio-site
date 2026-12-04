@@ -1,6 +1,6 @@
 const { useState, useEffect, useRef } = React;
 function Hero() {
-  const sentence = "I write docs, education, and developer content for the protocols building what's next.";
+  const sentence = "I write the docs and developer education for protocols building what's next, and I build mobile games and apps at my own studio.";
   const [typed, setTyped] = useState("");
   const [done, setDone] = useState(false);
   useEffect(() => {
@@ -28,32 +28,38 @@ function Hero() {
           <span className="wm-j">J</span>essie&nbsp;Mongeon
         </a>
         <ul className="hero-links">
+          <li><a href="#portfolio">Writing</a></li>
+          <li><a href="#apps">Apps</a></li>
+          <li><a href="#journal">Journal</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#featured">Featured</a></li>
-          <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#side-projects">Side Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
       <div className="container hero-inner">
         <div className="hero-eyebrow">
-          <span className="dot" /> <span className="eyebrow">Technical Writer · Web3 &amp; AI · Builder Education ·&nbsp;est.&nbsp;2021</span>
+          <span className="dot" /> <span className="eyebrow">Technical Writer · App Builder · Web3 &amp; AI ·&nbsp;est.&nbsp;2021</span>
         </div>
         <h1 className="hero-headline">
-          Docs that help builders <em>actually</em> build.
+          I write the docs. I <em>build</em> the apps.
         </h1>
         <p className="hero-sentence">
           {typed}
           <span className={`caret ${done ? "done" : ""}`}>▍</span>
         </p>
         <div className="hero-meta">
-          <div className="meta-card">
-            <span className="eyebrow">Currently</span>
-            <span>Tech Lead Manager, Builder Education @ Mysten Labs.</span>
+          <div className="meta-cards">
+            <div className="meta-card">
+              <span className="eyebrow">Writing</span>
+              <span>Tech Lead Manager, Builder Education @ Mysten Labs.</span>
+            </div>
+            <div className="meta-card">
+              <span className="eyebrow">Building</span>
+              <span>Six games and apps at Scrap Dog Studios.</span>
+            </div>
           </div>
           <div className="meta-actions">
-            <a className="btn primary" href="#featured">See featured work</a>
-            <a className="btn" href="#portfolio">View portfolio</a>
+            <a className="btn primary" href="#portfolio">See the writing</a>
+            <a className="btn primary" href="#apps">See the apps</a>
           </div>
         </div>
       </div>

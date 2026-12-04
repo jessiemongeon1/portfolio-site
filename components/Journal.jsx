@@ -3,6 +3,10 @@ const { useState, useEffect, useRef } = React;
 const JOURNAL_POSTS = [
   {
     id: "p8",
+    links: [
+      { label: "The Agent Skills standard", href: "https://agentskills.io/" },
+      { label: "My agent-friendly docs check", href: "https://github.com/jessiemongeon1/af-docs-check" }
+    ],
     title: "Agent skills: what the standard says, what the benchmarks found, and how to evaluate one",
     dek: "A report on skill design and evaluation: the SKILL.md standard, three benchmarks, the practitioner write-ups, and a year of my own eval data.",
     tag: "Evaluation",
@@ -196,6 +200,12 @@ const JOURNAL_POSTS = [
   },
   {
     id: "p7",
+    links: [
+      { label: "Code example validator", href: "https://github.com/jessiemongeon1/sui-docs-example-validator" },
+      { label: "Docs drift alert", href: "https://github.com/jessiemongeon1/sui-docs-drift-alert" },
+      { label: "Style guide checker", href: "https://github.com/jessiemongeon1/style-guide-checker" },
+      { label: "Agent-friendly docs check", href: "https://github.com/jessiemongeon1/af-docs-check" }
+    ],
     title: "A documentation-quality system for people and agents: every page, every pipeline, and what each one measures",
     dek: "Forty-one pages, twenty-four jobs, two public boards, and the failures that decided how the numbers are weighed.",
     tag: "Evaluation",
@@ -367,6 +377,10 @@ const JOURNAL_POSTS = [
   },
   {
     id: "p1",
+    links: [
+      { label: "2026 edition on Amazon", href: "https://www.amazon.com/Ultimate-Web3-Pocket-Guide-Second-ebook/dp/B0GZWHD6DZ" },
+      { label: "First edition on Product Hunt", href: "https://www.producthunt.com/products/the-ultimate-web3-pocket-guide" }
+    ],
     title: "Why I rewrote the Web3 Pocket Guide from scratch for the second edition",
     dek: "The ecosystem changed. The explanations had to change with it.",
     tag: "Books",
@@ -383,6 +397,10 @@ const JOURNAL_POSTS = [
   },
   {
     id: "p2",
+    links: [
+      { label: "My commits to the ICP docs repo", href: "https://github.com/dfinity/portal/commits?author=jessiemongeon1" },
+      { label: "Developer Journey launch post", href: "https://forum.dfinity.org/t/developer-liftoff-feedback-and-discussion/23893" }
+    ],
     title: "What I learned redesigning developer docs from the ground up at DFINITY",
     dek: "Five thousand commits, six rounds of user studies, and one big lesson about information architecture.",
     tag: "Docs strategy",
@@ -399,6 +417,10 @@ const JOURNAL_POSTS = [
   },
   {
     id: "p3",
+    links: [
+      { label: "Sui documentation", href: "https://docs.sui.io/" },
+      { label: "ICP documentation", href: "https://docs.internetcomputer.org/" }
+    ],
     title: "Moving from ICP to Sui: what changes and what doesn't when you switch ecosystems",
     dek: "The technology is different. The documentation problems are the same.",
     tag: "Transition",
@@ -414,6 +436,10 @@ const JOURNAL_POSTS = [
   },
   {
     id: "p4",
+    links: [
+      { label: "Developer Journey launch post", href: "https://forum.dfinity.org/t/developer-liftoff-feedback-and-discussion/23893" },
+      { label: "Developer Journey sample dapp", href: "https://github.com/jessiemongeon1/dev-journey-poll-dapp" }
+    ],
     title: "How I think about onboarding documentation for a new blockchain",
     dek: "The quickstart isn't the first thing developers read. It's the first thing they do.",
     tag: "Process",
@@ -430,6 +456,9 @@ const JOURNAL_POSTS = [
   },
   {
     id: "p5",
+    links: [
+      { label: "Mastering Web3 Documentation on Amazon", href: "https://www.amazon.com/Mastering-Web3-Documentation-Jessie-Mongeon/dp/B0D48FP8T1" }
+    ],
     title: "Writing a second book: what Mastering Web3 Documentation is actually about",
     dek: "There wasn't a resource for technical writers working in Web3. So I wrote one.",
     tag: "Books",
@@ -445,6 +474,10 @@ const JOURNAL_POSTS = [
   },
   {
     id: "p6",
+    links: [
+      { label: "HackMIT 2024 workshop repo", href: "https://github.com/jessiemongeon1/hackMIT-chain-fusion" },
+      { label: "Developer Journey launch post", href: "https://forum.dfinity.org/t/developer-liftoff-feedback-and-discussion/23893" }
+    ],
     title: "What I mean when I say 'developer education' instead of 'developer docs'",
     dek: "Documentation is part of it. But only part.",
     tag: "Strategy",
@@ -471,7 +504,7 @@ function Journal({ onOpen }) {
           </span>.</h2>
         </div>
         <p className="journal-sub">
-          Writing about docs, Web3, developer education, and the craft of making complex things legible. Posted when there's something worth saying.
+          Writing about docs, Web3, developer education, and the craft of making complex things legible. Each entry links to the work it's about.
         </p>
       </div>
 
@@ -490,6 +523,14 @@ function Journal({ onOpen }) {
               <p className="j-dek">{p.dek}</p>
               <span className="j-cta">Read entry <span className="arrow">→</span></span>
             </button>
+            {p.links && p.links.length > 0 && (
+              <div className="j-links">
+                <span className="j-links-k">Related</span>
+                {p.links.map(l => (
+                  <a key={l.href} href={l.href} target="_blank" rel="noreferrer">{l.label}</a>
+                ))}
+              </div>
+            )}
           </li>
         ))}
       </ol>
@@ -681,6 +722,16 @@ function JournalReader({ post, onClose }) {
           <div className="reader-prose">
             {renderBody(post.body)}
           </div>
+          {post.links && post.links.length > 0 && (
+            <div className="reader-links">
+              <span className="eyebrow">Further reading</span>
+              <ul>
+                {post.links.map(l => (
+                  <li key={l.href}><a href={l.href} target="_blank" rel="noreferrer">{l.label}</a></li>
+                ))}
+              </ul>
+            </div>
+          )}
           <div className="asterism"><span>✦</span><span>✦</span><span>✦</span></div>
           <p className="reader-sig">— J.M.</p>
         </div>

@@ -4,11 +4,12 @@ const STUDIO_APPS = [
   {
     id: "s1",
     name: "GIFTSTITCH",
-    sub: "Knitting & crochet organizer",
+    sub: "Knitting & crochet planner",
     headline: "Patterns, yarn stash, and gift projects in one place",
-    excerpt: "An organizer for knitters and crocheters that keeps patterns, yarn, and handmade gifts together, with due dates and progress at a glance.",
+    excerpt: "A planner for crocheters and knitters who make handmade gifts: pattern PDFs with a row counter, a yarn stash, project steps with daily targets, and reminders before birthdays and due dates.",
     kind: "App",
-    href: `${STUDIO_SITE}/giftstitch/`,
+    page: `${STUDIO_SITE}/giftstitch/`,
+    live: "https://hookbook.base44.app/",
     accent: "green"
   },
   {
@@ -16,9 +17,10 @@ const STUDIO_APPS = [
     name: "PICK N' PAW",
     sub: "Cozy treasure-hunting game",
     headline: "Dig through other people's junk and sell the treasure",
-    excerpt: "Sort through piles of castoffs, spot the valuables, and sell them for a profit.",
+    excerpt: "A scrappy dog digs through piles of castoffs for finds to keep or resell at a profit.",
     kind: "Game",
-    href: `${STUDIO_SITE}/pick-n-paw/`,
+    page: `${STUDIO_SITE}/pick-n-paw/`,
+    live: null,
     accent: "blue"
   },
   {
@@ -26,9 +28,11 @@ const STUDIO_APPS = [
     name: "GLOAM",
     sub: "Small local groups & meetups",
     headline: "A social app for small groups, not endless scrolling",
-    excerpt: "Gloam helps people find nearby meetups and keep up with small local groups, and it's designed to cut down on scrolling rather than feed it.",
+    excerpt: "Join small local interest groups and RSVP to nearby meetups, in an app designed to cut down on scrolling rather than feed it.",
     kind: "App",
-    href: `${STUDIO_SITE}/gloam/`,
+    page: `${STUDIO_SITE}/gloam/`,
+    live: "https://gloam-social.com",
+    liveLabel: "Visit gloam-social.com",
     accent: "green"
   },
   {
@@ -36,9 +40,10 @@ const STUDIO_APPS = [
     name: "JUST LISTED",
     sub: "Jewelry resale game",
     headline: "Buy mystery jewelry lots and flip the gems",
-    excerpt: "Spot the valuable pieces in each lot, style the product photos, and sell to buyers.",
+    excerpt: "Sort mystery lots, find the valuable pieces, style the product photos, and sell to picky buyers.",
     kind: "Game",
-    href: `${STUDIO_SITE}/just-listed/`,
+    page: `${STUDIO_SITE}/just-listed/`,
+    live: "https://curate-your-gem.base44.app/",
     accent: "blue"
   },
   {
@@ -46,19 +51,21 @@ const STUDIO_APPS = [
     name: "STITCHWOOD",
     sub: "Woodland tailoring game",
     headline: "Run a tailor's shop inside a hollow tree",
-    excerpt: "Hand-make sewn goods for the woodland critters who commission them.",
+    excerpt: "Hand-make outfits for the woodland critters who commission them.",
     kind: "Game",
-    href: `${STUDIO_SITE}/stitchwood/`,
+    page: `${STUDIO_SITE}/stitchwood/`,
+    live: "https://weave-wild-grow.base44.app/",
     accent: "green"
   },
   {
     id: "s6",
     name: "WITCHLET",
     sub: "Moon & Wheel of the Year companion",
-    headline: "A gentle companion for the moon and the sabbats",
-    excerpt: "Moon phases, the Wheel of the Year, altar setup, tarot card draws, and a private Book of Shadows for daily practice.",
+    headline: "A calm daily companion for the moon and the sabbats",
+    excerpt: "Moon phases, sabbats, altar planning, tarot card draws, and a private Book of Shadows, with no ads.",
     kind: "App",
-    href: `${STUDIO_SITE}/witchlet/`,
+    page: `${STUDIO_SITE}/witchlet/`,
+    live: "https://moonlit-grove.base44.app/",
     accent: "blue"
   }
 ];
@@ -71,14 +78,14 @@ function Studio() {
   );
 
   return (
-    <section id="side-projects" className="studio portfolio container">
+    <section id="apps" className="studio portfolio container">
       <div className="portfolio-head">
-        <span className="eyebrow">Side projects · Scrap Dog Studios</span>
-        <h2>Games and apps I build on the <span className="swoosh">side
+        <span className="eyebrow">Apps · Scrap Dog Studios</span>
+        <h2>Games and apps I <span className="swoosh">build
           <svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M2,14 Q50,2 100,10 T198,8" stroke="currentColor" strokeWidth="3" fill="none" strokeLinecap="round" /></svg>
         </span>.</h2>
         <p className="portfolio-sub">
-          Outside my docs work, I run Scrap Dog Studios, a small mobile app studio that makes cozy games and everyday apps. These are the ones in production now.
+          I run Scrap Dog Studios, a small mobile app studio. Every app here is in production for iPhone and Android, and most of them can be tried in a browser today.
         </p>
         <div className="portfolio-filters">
           {tags.map(t => (
@@ -93,13 +100,10 @@ function Studio() {
 
       <div className="clippings">
         {filtered.map((a, i) => (
-          <a
+          <article
             key={a.id}
             className={`clipping clipping-${a.accent} studio-app`}
             style={{ "--i": i }}
-            href={a.href}
-            target="_blank"
-            rel="noreferrer"
           >
             <div className="clipping-inner">
               <div className="masthead">
@@ -108,14 +112,19 @@ function Studio() {
               </div>
               <h3 className="clipping-headline">{a.headline}</h3>
               <p className="clipping-excerpt">{a.excerpt}</p>
+              <div className="clipping-links">
+                {a.live && <a href={a.live} target="_blank" rel="noreferrer">{a.liveLabel || "Try it in a browser"}</a>}
+                <a href={a.page} target="_blank" rel="noreferrer">App page</a>
+              </div>
               <div className="clipping-foot">
                 <span>{a.kind}</span>
                 <span className="dot" />
+                <span>iPhone &amp; Android</span>
+                <span className="dot" />
                 <span>In production</span>
-                <span className="clipping-read">Visit the app page</span>
               </div>
             </div>
-          </a>
+          </article>
         ))}
       </div>
 

@@ -76,10 +76,10 @@ function App() {
   return (
     <>
       <Hero />
-      <div className="fade-up"><About /></div>
       <div className="fade-up"><Featured /></div>
       <div className="fade-up"><Portfolio /></div>
       <div className="fade-up"><Studio /></div>
+      <div className="fade-up"><About /></div>
       <div className="fade-up"><Journal onOpen={setOpenPost} /></div>
       <div className="fade-up"><Reading /></div>
       <div className="fade-up"><Contact /></div>
