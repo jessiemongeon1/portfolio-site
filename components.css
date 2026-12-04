@@ -1208,3 +1208,30 @@ a.featured-pub:hover { color: var(--ink); text-decoration: underline; }
 @media (max-width: 1080px) { .featured-trio { grid-template-columns: 1fr; } }
 .featured-ai { background: color-mix(in oklch, var(--blue) 26%, var(--paper)); }
 button.btn { cursor: pointer; }
+
+/* Featured trio: keep the kicker on one line where it fits, and line up
+   title, text and buttons across the three cards. */
+.featured-trio .featured-meta { flex-wrap: wrap; row-gap: 4px; }
+.featured-trio .featured-meta span { white-space: nowrap; }
+.featured-docs .featured-title em { color: var(--blue-ink); }
+@media (min-width: 1081px) {
+  .featured-trio { row-gap: 0; }
+  .featured-trio .featured-card {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+  .featured-trio .featured-body {
+    grid-row: 1 / -1;
+    display: grid;
+    grid-template-rows: subgrid;
+    row-gap: 16px;
+  }
+  .featured-trio .featured-actions { align-self: end; }
+  .featured-trio .featured-title { font-size: clamp(26px, 2.3vw, 34px); }
+  .featured-trio .featured-meta { letter-spacing: 0.14em; }
+}
+@media (max-width: 1080px) {
+  .featured-trio .featured-card { display: flex; }
+}
