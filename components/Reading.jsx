@@ -48,19 +48,15 @@ function Contact() {
             <span className="eyebrow">Get in touch</span>
             <h2>Need <em>great docs</em>, or want to talk apps?</h2>
             <p>
-              I work with protocols, foundations, and developer-facing teams on docs strategy, onboarding, and technical education. The best way to reach me is a short email with what you're building and what's broken. For the apps, write to the studio.
+              I work with protocols, foundations, and developer-facing teams on docs strategy, onboarding, and technical education. The best way to reach me is a short email with what you're building and what's broken.
             </p>
-            <div className="contact-actions">
-              <a className="btn primary" href="mailto:jessie.writes.docs@gmail.com">jessie.writes.docs@gmail.com</a>
-              <a className="btn" href="mailto:hello@scrapdogstudios.com">hello@scrapdogstudios.com</a>
-            </div>
+            <a className="btn primary" href="mailto:jessie.writes.docs@gmail.com">jessie.writes.docs@gmail.com</a>
           </div>
           <div className="contact-meta">
             <ul>
               <li><span className="k">LinkedIn</span><a href="https://www.linkedin.com/in/jessie-mongeon/" target="_blank" rel="noreferrer">/in/jessie-mongeon</a></li>
               <li><span className="k">Amazon</span><a href="https://www.amazon.com/stores/Jessie-Mongeon/author/B0BG9D7WZP" target="_blank" rel="noreferrer">Author page</a></li>
               <li><span className="k">Twitter / X</span><a href="https://x.com/JessieWritesx" target="_blank" rel="noreferrer">@JessieWritesx</a></li>
-              <li><span className="k">Studio</span><a href="https://scrapdogstudios.com" target="_blank" rel="noreferrer">scrapdogstudios.com</a></li>
               <li><span className="k">Medium</span><a href="https://jmongeon.medium.com/" target="_blank" rel="noreferrer">jmongeon.medium.com</a></li>
               <li><span className="k">GitHub</span><a href="https://github.com/jessiemongeon1" target="_blank" rel="noreferrer">/jessiemongeon1</a></li>
             </ul>
