@@ -3,6 +3,7 @@ const STUDIO_SITE = "https://scrapdogstudios.com";
 const STUDIO_APPS = [
   {
     id: "s1",
+    appStore: "https://apps.apple.com/us/app/giftstitch-crochet-knitting/id6824755843",
     name: "GIFTSTITCH",
     sub: "Knitting & crochet planner",
     headline: "Patterns, yarn stash, and gift projects in one place",
@@ -25,6 +26,7 @@ const STUDIO_APPS = [
   },
   {
     id: "s3",
+    appStore: "https://apps.apple.com/us/app/gloam-social-circles/id6809840971",
     name: "GLOAM",
     sub: "Small local groups & meetups",
     headline: "A social app for small groups, not endless scrolling",
@@ -37,6 +39,7 @@ const STUDIO_APPS = [
   },
   {
     id: "s4",
+    appStore: "https://apps.apple.com/us/app/just-listed-jewelry-tycoon/id6826088039",
     name: "JUST LISTED",
     sub: "Jewelry resale game",
     headline: "Buy mystery jewelry lots and flip the gems",
@@ -48,6 +51,7 @@ const STUDIO_APPS = [
   },
   {
     id: "s5",
+    appStore: "https://apps.apple.com/us/app/stitchwood-cozy-sewing-shop/id6825630692",
     name: "STITCHWOOD",
     sub: "Woodland tailoring game",
     headline: "Run a tailor's shop inside a hollow tree",
@@ -59,6 +63,7 @@ const STUDIO_APPS = [
   },
   {
     id: "s6",
+    appStore: "https://apps.apple.com/us/app/witchlet-daily-wicca/id6828905787",
     name: "WITCHLET",
     sub: "Moon & Wheel of the Year companion",
     headline: "A calm daily companion for the moon and the sabbats",
@@ -80,12 +85,12 @@ function Studio() {
   return (
     <section id="apps" className="studio portfolio container">
       <div className="portfolio-head">
-        <span className="eyebrow">Apps · iPhone &amp; Android</span>
+        <span className="eyebrow">Apps · iPhone · On the App Store</span>
         <h2>Games and apps I <span className="swoosh">build
           <svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M2,14 Q50,2 100,10 T198,8" stroke="currentColor" strokeWidth="3" fill="none" strokeLinecap="round" /></svg>
         </span>.</h2>
         <p className="portfolio-sub">
-          Cozy games and everyday apps I design and build myself. Every one is in production for iPhone and Android, and most can be tried in a browser today.
+          Cozy games and everyday apps I design and build myself. Every one is on the App Store for iPhone, and most can be tried in a browser too.
         </p>
         <div className="portfolio-filters">
           {tags.map(t => (
@@ -113,15 +118,16 @@ function Studio() {
               <h3 className="clipping-headline">{a.headline}</h3>
               <p className="clipping-excerpt">{a.excerpt}</p>
               <div className="clipping-links">
+                {a.appStore && <a href={a.appStore} target="_blank" rel="noreferrer">Download on the App Store</a>}
                 {a.live && <a href={a.live} target="_blank" rel="noreferrer">{a.liveLabel || "Try it in a browser"}</a>}
                 <a href={a.page} target="_blank" rel="noreferrer">App page</a>
               </div>
               <div className="clipping-foot">
                 <span>{a.kind}</span>
                 <span className="dot" />
-                <span>iPhone &amp; Android</span>
-                <span className="dot" />
-                <span>In production</span>
+                <span>iPhone</span>
+                {a.appStore && <span className="dot" />}
+                {a.appStore && <span>On the App Store</span>}
               </div>
             </div>
           </article>

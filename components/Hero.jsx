@@ -54,7 +54,7 @@ function Hero() {
             </div>
             <div className="meta-card">
               <span className="eyebrow">Building</span>
-              <span>Six games and apps for iPhone &amp; Android.</span>
+              <span>Six games and apps for iPhone, on the App Store.</span>
             </div>
           </div>
           <div className="meta-actions">

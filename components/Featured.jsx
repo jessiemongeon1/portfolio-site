@@ -23,7 +23,7 @@ function Featured() {
         <article className="featured-card featured-app">
           <div className="featured-body">
             <div className="featured-meta">
-              <span>Apps</span><span>·</span><span>iPhone &amp; Android</span><span>·</span><span>In production</span>
+              <span>Apps</span><span>·</span><span>iPhone</span><span>·</span><span>On the App Store</span>
             </div>
             <h2 className="featured-title">
               <em>Giftstitch</em>: a planner for handmade gifts
@@ -32,8 +32,8 @@ function Featured() {
               For crocheters and knitters who make gifts: pattern PDFs with a row counter, a yarn stash, project steps with daily targets, and reminders before birthdays and due dates. No account on iPhone, works offline, no ads or tracking.
             </p>
             <div className="featured-actions">
-              <a className="btn primary" href="https://hookbook.base44.app/" target="_blank" rel="noreferrer">Try Giftstitch</a>
-              <a className="featured-pub" href="https://scrapdogstudios.com/giftstitch/" target="_blank" rel="noreferrer">More about <em>Giftstitch</em></a>
+              <a className="btn primary" href="https://apps.apple.com/us/app/giftstitch-crochet-knitting/id6824755843" target="_blank" rel="noreferrer">Download on the App Store</a>
+              <a className="featured-pub" href="https://hookbook.base44.app/" target="_blank" rel="noreferrer">Or try <em>Giftstitch</em> in a browser</a>
             </div>
           </div>
         </article>
