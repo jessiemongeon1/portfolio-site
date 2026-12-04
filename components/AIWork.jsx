@@ -79,7 +79,7 @@ const AI_WORK = [
 function AIWork({ onOpen }) {
   const [filter, setFilter] = React.useState("All");
   const tags = ["All", "Benchmark", "AEO/GEO", "Pipeline", "Writing"];
-  const posts = JOURNAL_POSTS.filter(p => p.tag === "Evaluation");
+  const posts = JOURNAL_POSTS.filter(p => p.tag === "Evaluation" || p.section === "ai");
   const findPost = id => JOURNAL_POSTS.find(p => p.id === id);
   const cards = filter === "Writing" ? [] : AI_WORK.filter(c =>
     filter === "All" || c.kicker.startsWith(filter)
