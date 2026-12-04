@@ -24,7 +24,7 @@ function About() {
             <li><span className="k">Based</span><span className="v">Austin, TX</span></li>
             <li><span className="k">Currently</span><span className="v">Tech Lead Manager, Builder Education @ Mysten Labs</span></li>
             <li><span className="k">Specialty</span><span className="v">Developer docs, onboarding, information architecture, Web3 & AI</span></li>
-            <li><span className="k">Apps</span><span className="v">Six games and apps for iPhone, on the App Store</span></li>
+            <li><span className="k">Apps</span><span className="v">Five games and apps for iPhone, on the App Store</span></li>
             <li><span className="k">Books</span><span className="v">The Ultimate Web3 Pocket Guide &amp; Mastering Web3 Documentation</span></li>
           </ul>
         </div>

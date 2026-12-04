@@ -60,18 +60,6 @@ const STUDIO_APPS = [
     page: `${STUDIO_SITE}/stitchwood/`,
     live: "https://weave-wild-grow.base44.app/",
     accent: "green"
-  },
-  {
-    id: "s6",
-    appStore: "https://apps.apple.com/us/app/witchlet-daily-wicca/id6828905787",
-    name: "WITCHLET",
-    sub: "Moon & Wheel of the Year companion",
-    headline: "A calm daily companion for the moon and the sabbats",
-    excerpt: "Moon phases, sabbats, altar planning, tarot card draws, and a private Book of Shadows, with no ads.",
-    kind: "App",
-    page: `${STUDIO_SITE}/witchlet/`,
-    live: "https://moonlit-grove.base44.app/",
-    accent: "blue"
   }
 ];
 
