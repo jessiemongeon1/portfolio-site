@@ -50,7 +50,7 @@ function Hero() {
           <div className="meta-cards">
             <div className="meta-card">
               <span className="eyebrow">Writing</span>
-              <span>Tech Lead Manager, Builder Education @ Mysten Labs.</span>
+              <span>Senior Tech Writer &amp; AI Evaluation Engineer @ Mysten Labs.</span>
             </div>
             <div className="meta-card">
               <span className="eyebrow">Building</span>

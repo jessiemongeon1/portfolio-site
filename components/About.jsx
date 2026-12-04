@@ -12,7 +12,7 @@ function About() {
           <span className="eyebrow">About</span>
           <h2>A technical writer with a <em>builder's</em> instinct.</h2>
           <p>
-            I'm Jessie. For the last six years I've been embedded in Web3 &mdash; writing the docs, tutorials, and education that help developers actually build. Most recently I lead the Builder Education team at Mysten Labs; before that I owned all of developer documentation for the Internet Computer at DFINITY, racking up 5,000+ commits and redesigning the docs from the ground up.
+            I'm Jessie. For the last six years I've been embedded in Web3 &mdash; writing the docs, tutorials, and education that help developers actually build. Today I'm a Senior Tech Writer and AI Evaluation Engineer at Mysten Labs, measuring whether AI agents and developers can actually build on Sui with our docs, after leading its Builder Education team. Before that I owned all of developer documentation for the Internet Computer at DFINITY, racking up 5,000+ commits and redesigning the docs from the ground up.
           </p>
           <p>
             I also design and build my own mobile games and apps, from Giftstitch, a planner for crocheters and knitters, to Pick n' Paw and Stitchwood.
@@ -22,7 +22,7 @@ function About() {
           </p>
           <ul className="about-facts">
             <li><span className="k">Based</span><span className="v">Austin, TX</span></li>
-            <li><span className="k">Currently</span><span className="v">Tech Lead Manager, Builder Education @ Mysten Labs</span></li>
+            <li><span className="k">Currently</span><span className="v">Senior Tech Writer &amp; AI Evaluation Engineer (AEO/GEO/SEO) @ Mysten Labs</span></li>
             <li><span className="k">Specialty</span><span className="v">Developer docs, onboarding, information architecture, Web3 & AI</span></li>
             <li><span className="k">Apps</span><span className="v">Five games and apps for iPhone, on the App Store</span></li>
             <li><span className="k">Books</span><span className="v">The Ultimate Web3 Pocket Guide &amp; Mastering Web3 Documentation</span></li>
