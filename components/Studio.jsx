@@ -127,12 +127,12 @@ function Studio() {
   return (
     <section id="apps" className="studio portfolio container">
       <div className="portfolio-head">
-        <span className="eyebrow">Apps · iPhone · Scrap Dog Studios</span>
+        <span className="eyebrow">Apps · iPhone</span>
         <h2>Games and apps I <span className="swoosh">build
           <svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M2,14 Q50,2 100,10 T198,8" stroke="currentColor" strokeWidth="3" fill="none" strokeLinecap="round" /></svg>
         </span>.</h2>
         <p className="portfolio-sub">
-          Cozy games and everyday apps I design and build myself under Scrap Dog Studios, all for iPhone. The newest are on their way to the App Store.
+          Cozy games and everyday apps I design and build myself, all for iPhone. The newest are on their way to the App Store.
         </p>
         <div className="portfolio-filters">
           {tags.map(t => (
