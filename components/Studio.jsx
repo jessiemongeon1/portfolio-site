@@ -58,16 +58,6 @@ const STUDIO_APPS = [
     accent: "green"
   },
   {
-    id: "s6",
-    name: "WITCHLET",
-    sub: "Daily practice companion",
-    headline: "A gentle daily companion for Wiccan and pagan practice",
-    excerpt: "Follow the moon and the Wheel of the Year, set up an altar, draw a tarot card, and keep a private Book of Shadows, all in one calm place.",
-    kind: "App",
-    page: `${STUDIO_SITE}/witchlet/`,
-    accent: "blue"
-  },
-  {
     id: "s7",
     comingSoon: true,
     name: "PATCHBOOK",
@@ -77,7 +67,7 @@ const STUDIO_APPS = [
     kind: "App",
     platform: "iPhone & iPad",
     page: `${STUDIO_SITE}/patchbook/`,
-    accent: "green"
+    accent: "blue"
   },
   {
     id: "s8",
@@ -88,7 +78,7 @@ const STUDIO_APPS = [
     excerpt: "A card roguelite: hit the weekend sales, build lots from your finds, and flip them for profit before the weekends run out.",
     kind: "Game",
     page: `${STUDIO_SITE}/early-bird/`,
-    accent: "blue"
+    accent: "green"
   },
   {
     id: "s9",
@@ -99,7 +89,7 @@ const STUDIO_APPS = [
     excerpt: "A cozy block puzzle: drag fabric patches onto the quilt where the colors match and stitch 150 handmade blocks. Plays offline, no account.",
     kind: "Game",
     page: `${STUDIO_SITE}/scrap-happy/`,
-    accent: "green"
+    accent: "blue"
   },
   {
     id: "s10",
@@ -111,7 +101,7 @@ const STUDIO_APPS = [
     kind: "App",
     platform: "iPhone & iPad",
     page: `${STUDIO_SITE}/peekpost/`,
-    accent: "blue"
+    accent: "green"
   },
   {
     id: "s11",
@@ -123,7 +113,7 @@ const STUDIO_APPS = [
     kind: "App",
     platform: "iPhone & iPad",
     page: `${STUDIO_SITE}/hearthready/`,
-    accent: "green"
+    accent: "blue"
   }
 ];
 
