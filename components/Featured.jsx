@@ -51,7 +51,7 @@ function Featured({ onOpen }) {
             </p>
             <div className="featured-actions">
               <a className="btn primary" href="https://apps.apple.com/us/app/giftstitch-crochet-knitting/id6824755843" target="_blank" rel="noreferrer">Download on the App Store</a>
-              <a className="featured-pub" href="https://hookbook.base44.app/" target="_blank" rel="noreferrer">Or try <em>Giftstitch</em> in a browser</a>
+              <a className="featured-pub" href="https://scrapdogstudios.com/giftstitch/" target="_blank" rel="noreferrer">More about <em>Giftstitch</em></a>
             </div>
           </div>
         </article>
