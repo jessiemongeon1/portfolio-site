@@ -28,7 +28,7 @@ function About() {
             <li><span className="k">Currently</span><span className="v">Senior Tech Writer &amp; AI Evaluation Engineer (AEO/GEO/SEO) @ Mysten Labs</span></li>
             <li><span className="k">Specialty</span><span className="v">Developer docs, AI evaluation, AEO/GEO, information architecture, Web3</span></li>
             <li><span className="k">AI evaluation</span><span className="v">Agent benchmarks, oracle review, AEO/GEO competitive analysis</span></li>
-            <li><span className="k">Apps</span><span className="v">Eleven games and apps for iPhone, from Scrap Dog Studios</span></li>
+            <li><span className="k">Apps</span><span className="v">Ten games and apps for iPhone, from Scrap Dog Studios</span></li>
             <li><span className="k">Books</span><span className="v">The Ultimate Web3 Pocket Guide &amp; Mastering Web3 Documentation</span></li>
           </ul>
         </div>
