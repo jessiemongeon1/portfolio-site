@@ -59,7 +59,7 @@ function Hero() {
             </div>
             <div className="meta-card">
               <span className="eyebrow">Building</span>
-              <span>Giftstitch, Pick n' Paw, Gloam, Just Listed, Stitchwood, Patchbook, Early Bird, Scrap Happy, Peekpost and Hearthready.</span>
+              <span>Cozy games and apps for niche hobbies, made for iPhone.</span>
             </div>
           </div>
           <div className="meta-actions">
